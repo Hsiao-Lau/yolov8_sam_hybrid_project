@@ -1,16 +1,14 @@
-# Prerequisites
- ## Dataset
- Both dataset its details could be found at its original website.    
- （1）Prostate158[](https://github.com/kbressem/prostate158)  
-       The training dataset (139 MRIs) could be freely available at [DOI](https://doi.org/10.5281/zenodo.6481141).  
-       The test dataset（19 additional MRIs）could be freely available at [DOI](https://doi.org/10.5281/zenodo.6592345).    
-  （2）ISIC2018
+Both dataset its details could be found at its original website.   
+ （1）Prostate158 [DOI](https://doi.org/10.1016/j.compbiomed.2022.105817)  [url](https://github.com/kbressem/prostate158) \
+       The training dataset (139 MRIs) could be freely available at [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6481141.svg)](https://doi.org/10.5281/zenodo.6481141).  \
+       The test dataset（19 additional MRIs）could be freely available at [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6592345.svg)](https://doi.org/10.5281/zenodo.6592345).    \
+  （2）ISIC2018\
       The dataset could be freely available at [url](https://challenge.isic-archive.com/data/#2018).
 # Usage
 ## Installation
 (1)clone the repository:<git clone https://github.com/Hsiao-Lau/YOLOv8-SAM-Hybrid-Project.git>.   
 (2)set up and activate the virtual environment of the project
-Dependencies can be installed using:
+Dependencies can be installed using:\
 ```
 pip3 install -r requirements.txt
 ```
